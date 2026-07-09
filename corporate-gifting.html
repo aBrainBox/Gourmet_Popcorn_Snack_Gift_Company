@@ -10,7 +10,7 @@
     <!-- Bootstrap Grid -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <!-- Style Sheets -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/dark.css">
@@ -200,61 +200,79 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
+        <!-- FOOTER -->
     <footer>
         <div class="container">
+
+<!-- Footer Columns -->
             <div class="row g-5">
                 <div class="col-lg-3 col-md-6">
-                    <a href="index.html" class="logo mb-4" style="color: #FFFDF8;">
+                    <a href="index.html" class="logo mb-3">
                         <i class="fa-solid fa-cookie-bite"></i> Popcorn Bliss
                     </a>
-                    <p style="color: rgba(255,253,248,0.7); font-size: 0.95rem;">Popcorn Bliss crafts premium gourmet snack tins, hand-tumbled with local butter and organic sugar. Embellished for festive gifting.</p>
+                    <p class="footer-brand-text mb-4">
+                        Popcorn Bliss crafts premium gourmet snack tins, hand-tumbled with local butter and organic sugar. Embellished for festive gifting.
+                    </p>
                     <div class="footer-socials">
                         <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                         <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#" class="footer-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                     </div>
                 </div>
-                
-                <div class="col-lg-3 col-md-6">
+
+                <div class="col-lg-2 offset-lg-1 col-md-6">
                     <h5>Gourmet Shop</h5>
-                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem;">
+                    <ul class="footer-links">
                         <li><a href="shop.html">Popcorn Flavors</a></li>
                         <li><a href="gift-tins.html">Custom Gift Tins</a></li>
-                        <li><a href="shop.html">Seasonal Gift Hampers</a></li>
+                        <li><a href="shop.html">Seasonal Hampers</a></li>
                         <li><a href="bulk-orders.html">Popcorn Boxes</a></li>
                         <li><a href="shop.html">Star Flavors Mix</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="col-lg-3 col-md-6">
                     <h5>Business Solutions</h5>
-                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem;">
+                    <ul class="footer-links">
                         <li><a href="corporate-gifting.html">Corporate Gifts</a></li>
                         <li><a href="custom-branding.html">Branded Metal Lids</a></li>
                         <li><a href="bulk-orders.html">Volume Discounts</a></li>
-                        <li><a href="custom-branding.html">Ribbons & Sleeve Designs</a></li>
+                        <li><a href="custom-branding.html">Ribbon & Sleeve Designs</a></li>
                         <li><a href="contact.html">Concierge Service</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="col-lg-3 col-md-6">
-                    <h5>Newsletter Sign Up</h5>
-                    <p style="color: rgba(255,253,248,0.7); font-size: 0.9rem;">Join our email list to receive seasonal promotions, recipe announcements, and bulk catalogs.</p>
+                    <h5>Join the Club</h5>
+                    <p class="footer-newsletter-text mb-4">
+                        Subscribe to receive seasonal promotions, flavor announcements, and bulk catalogs.
+                    </p>
                     <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email Address" class="newsletter-input" required>
-                        <button type="submit" class="newsletter-submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                        <div class="newsletter-form-container">
+                            <input type="email" placeholder="Your Email Address" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-submit" aria-label="Subscribe">
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </div>
                     </form>
                 </div>
             </div>
-            
+
+            <!-- Footer Bottom -->
             <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
                 <p class="mb-0">&copy; 2026 Popcorn Bliss Gifting LLC. All rights reserved.</p>
-                <div class="d-flex gap-3">
+                <div class="footer-bottom-links d-flex gap-4">
                     <a href="contact.html">Privacy Policy</a>
                     <a href="contact.html">Terms of Service</a>
                     <a href="contact.html">Store Locator</a>
+                </div>
+                <div class="footer-payment-icons d-flex gap-2">
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-amex" title="American Express"></i>
+                    <i class="fa-brands fa-cc-paypal" title="Paypal"></i>
+                    <i class="fa-brands fa-cc-apple-pay" title="Apple Pay"></i>
                 </div>
             </div>
         </div>
