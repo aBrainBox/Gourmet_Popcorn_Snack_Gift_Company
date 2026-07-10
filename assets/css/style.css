@@ -50,7 +50,7 @@
 }
 
 html, body {
-    overflow-x: hidden;
+    /* No overflow-x to prevent breaking position: sticky */
 }
 
 body {
