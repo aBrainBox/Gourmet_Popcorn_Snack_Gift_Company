@@ -5,6 +5,9 @@
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Initial page reveal
     document.body.classList.add('page-reveal');
+    setTimeout(() => {
+        document.body.classList.remove('page-reveal');
+    }, 1000);
 
     // 2. Initialize scroll observer for CSS animations fallback
     initScrollAnimations();
