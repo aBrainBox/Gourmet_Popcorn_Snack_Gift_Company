@@ -1450,6 +1450,22 @@ html[dir="rtl"] .offset-md-4 {
     }
 
     /* Shop Catalog adjustments for 1024px Tab View */
+    #shop-page .shop-banner {
+        padding-top: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+    }
+    #shop-page .shop-banner .container {
+        text-align: center !important;
+    }
+    #shop-page .shop-banner h1 {
+        font-size: 2.25rem !important;
+        margin-bottom: 0.35rem !important;
+        text-align: center !important;
+    }
+    #shop-page .shop-banner p {
+        text-align: center !important;
+    }
+
     #shop-page .col-lg-3.d-none.d-lg-block {
         display: none !important;
     }
